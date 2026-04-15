@@ -1,0 +1,17 @@
+/glide
+/dist/
+/bin/
+
+*.test
+*.out
+coverage.*
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.idea/
+.vscode/
+.claude/
+*.swp
